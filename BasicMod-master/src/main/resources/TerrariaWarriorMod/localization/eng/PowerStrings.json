@@ -1,0 +1,17 @@
+{
+  "TerrariaWarriorMod:ChlorophyteArmorPower": {
+    "NAME": "ChlorophyteArmor",
+    "DESCRIPTIONS": [
+      "Everytime you play *SwordBeam ，deal damage to a random enemy",
+      "equal to #b"
+    ]
+  },
+  "TerrariaWarriorMod:SwordBeamDamagePower": {
+    "NAME": "Sword Beam Boost",
+    "DESCRIPTIONS": [
+      "*SwordBeam deals #b",
+      " additional damage.",
+      " NL *SwordBeam targets ALL enemies."
+    ]
+  }
+}

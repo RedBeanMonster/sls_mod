@@ -1,0 +1,70 @@
+{
+  "${modID}:ExampleCard": {
+    "NAME": "Name",
+    "DESCRIPTION": "Description.",
+    "UPGRADE_DESCRIPTION": "This will automatically be used if the card is upgraded. Remove it if unneeded.",
+    "EXTENDED_DESCRIPTION": [
+      "You can put more text in here.",
+      "If you need to use it for stuff.",
+      "Blizzard is a good example for this."
+    ]
+  },
+  "${modID}:Strike": {
+    "NAME": "Strike",
+    "DESCRIPTION": "Deal !D! damage."
+  },
+
+  "${modID}:CopperShortsword": {
+    "NAME": "CopperShortSword",
+    "DESCRIPTION": "Deal !D! damage."
+  },
+
+  "${modID}:Defend": {
+    "NAME": "Defend",
+    "DESCRIPTION": "Deal !B! Block."
+  },
+  "${modID}:BladeOfGrass": {
+    "NAME": "BladeOfGrass",
+    "DESCRIPTION": "Deal !D! damage. NL Apply !M! Poison.",
+    "EXTENDED_DESCRIPTION": [
+      "At the beginning of its turn, ",
+      "the target loses X HP and 1 stack of poison."
+    ]
+  },
+  "${modID}:BeamSword": {
+    "NAME": "BeamSword",
+    "DESCRIPTION": "Deal !D! damage. NL Add 1 SwordBeam into your hand."
+  },
+  "${modID}:SwordBeam": {
+    "NAME": "SwordBeam",
+    "DESCRIPTION": "Deal !D! damage. NL Draw 1 card."
+  },
+  "${modID}:EnchantedSwordShrine": {
+    "NAME": "EnchantedSwordShrine",
+    "DESCRIPTION": "Retain. NL add !M! *SwordBeam to your hand。 NL exhaust。"
+  },
+  "${modID}:FetidBaghnakhs": {
+    "NAME": "FetidBaghnakhs",
+    "DESCRIPTION": "Deal !D! damage !M! times."
+  },
+  "${modID}:ChlorophyteArmor": {
+    "NAME": "ChlorophyteArmor",
+    "DESCRIPTION": "Whenever you play a *SwordBeam, deal !M! damage to a random enemy. NL *SwordBeam deals !M! additional damage."
+  },
+  "TerrariaWarriorMod:StarWrath": {
+    "NAME": "Star Wrath",
+    "DESCRIPTION": "Increase *SwordBeam damage by !M! this combat. NL Your *SwordBeams now deal damage to ALL enemies.",
+    "UPGRADE_DESCRIPTION": "Innate. NL Increase *SwordBeam damage by !M! this combat. NL Your *SwordBeams now deal damage to ALL enemies."
+  },
+  "TerrariaWarriorMod:VampireKnives": {
+    "NAME": "Vampire Knives",
+    "DESCRIPTION": "Deal !D! damage. NL Heal !M! HP. NL Exhaust."
+  },
+  "TerrariaWarriorMod:IronSkinPotion": {
+    "NAME": "IronSkinPotion",
+    "DESCRIPTION": "Gain !B! Block. NL Gain !M! Plated Armor. NL Exhaust."
+  }
+
+}
+
+

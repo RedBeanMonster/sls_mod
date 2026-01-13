@@ -1,0 +1,9 @@
+{
+  "relics": [
+    {
+      "id": "mymod:starter_relic",
+      "name": "初始遗物",
+      "description": "这是一个新角色的初始遗物，赋予你额外的力量。"
+    }
+  ]
+}

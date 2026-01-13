@@ -1,0 +1,11 @@
+{
+  "modid": "my-slayspire-mod",
+  "name": "My Slay the Spire Mod",
+  "author_list": ["User"],
+  "description": "A mod that adds a new character to Slay the Spire.",
+  "version": "1.0.0",
+  "sts_version": "12-18-2022",
+  "dependencies": ["basemod", "stslib"],
+  "update_json": ""
+}
+

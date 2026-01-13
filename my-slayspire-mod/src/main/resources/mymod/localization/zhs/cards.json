@@ -1,0 +1,16 @@
+{
+  "cards": {
+    "Strike_MyChar": {
+      "NAME": "打击",
+      "DESCRIPTION": "对敌人造成 6 点伤害。"
+    },
+    "Defend_MyChar": {
+      "NAME": "防御",
+      "DESCRIPTION": "获得 5 点护甲。"
+    },
+    "SpecialAbility_MyChar": {
+      "NAME": "特殊能力",
+      "DESCRIPTION": "选择一张牌并抽取一张额外的牌。"
+    }
+  }
+}
